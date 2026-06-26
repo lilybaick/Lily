@@ -1,0 +1,44 @@
+<svg width="100%" viewBox="0 0 680 760" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Coordinator, Clinician, Client ecosystem Venn diagram</title>
+  <desc>Three overlapping circles showing tools and touchpoints shared between Coordinator, Clinician, and Client roles.</desc>
+
+  <circle cx="270" cy="270" r="185" fill="#EEEDFE" fill-opacity="0.5" stroke="#534AB7" stroke-width="1"/>
+  <circle cx="410" cy="270" r="185" fill="#E1F5EE" fill-opacity="0.5" stroke="#0F6E56" stroke-width="1"/>
+  <circle cx="340" cy="400" r="185" fill="#FAEEDA" fill-opacity="0.5" stroke="#854F0B" stroke-width="1"/>
+
+  <text x="116" y="178" text-anchor="middle" fill="#3C3489" font-size="14px" font-weight="500">Coordinator</text>
+  <text x="116" y="198" text-anchor="middle" fill="#534AB7" font-size="12px">CareCoordinator Console ★</text>
+  <text x="116" y="215" text-anchor="middle" fill="#534AB7" font-size="12px">GoHighLevel</text>
+  <text x="116" y="232" text-anchor="middle" fill="#534AB7" font-size="12px">Corna · Buffer</text>
+  <text x="116" y="249" text-anchor="middle" fill="#534AB7" font-size="12px">Accounting/Quickbooks</text>
+
+  <text x="564" y="178" text-anchor="middle" fill="#085041" font-size="14px" font-weight="500">Clinician</text>
+  <text x="564" y="198" text-anchor="middle" fill="#0F6E56" font-size="12px">Clinician Console ★</text>
+  <text x="564" y="215" text-anchor="middle" fill="#0F6E56" font-size="12px">Informal messaging</text>
+  <text x="564" y="232" text-anchor="middle" fill="#0F6E56" font-size="12px">Group chats · SMS</text>
+
+  <text x="340" y="582" text-anchor="middle" fill="#633806" font-size="14px" font-weight="500">Client</text>
+  <text x="340" y="600" text-anchor="middle" fill="#854F0B" font-size="12px">SMS · Email · Call</text>
+  <text x="340" y="617" text-anchor="middle" fill="#854F0B" font-size="12px">Messaging · Greeting cards</text>
+  <text x="340" y="634" text-anchor="middle" fill="#854F0B" font-size="12px">Google · Business page</text>
+  <text x="340" y="651" text-anchor="middle" fill="#854F0B" font-size="12px">Referrals · Socials</text>
+
+  <text x="340" y="192" text-anchor="middle" fill="#26215C" font-size="14px" font-weight="500">Microsoft suite ▲</text>
+  <text x="340" y="210" text-anchor="middle" fill="#3C3489" font-size="12px">Teams · SharePoint</text>
+  <text x="340" y="227" text-anchor="middle" fill="#3C3489" font-size="12px">Staff resources · Gusto</text>
+
+  <text x="218" y="430" text-anchor="middle" fill="#412402" font-size="14px" font-weight="500">GHL data ▲</text>
+
+  <text x="464" y="406" text-anchor="middle" fill="#085041" font-size="14px" font-weight="500">Shared care</text>
+  <text x="464" y="424" text-anchor="middle" fill="#0F6E56" font-size="12px">In-person meetings</text>
+  <text x="464" y="441" text-anchor="middle" fill="#0F6E56" font-size="12px">Virtual meetings</text>
+  <text x="464" y="458" text-anchor="middle" fill="#0F6E56" font-size="12px">SP messages</text>
+  <text x="464" y="475" text-anchor="middle" fill="#0F6E56" font-size="12px">Clinician matching ★</text>
+  <text x="464" y="492" text-anchor="middle" fill="#0F6E56" font-size="12px">Interactive FAQ ★</text>
+
+  <text x="340" y="324" text-anchor="middle" fill="#26215C" font-size="14px" font-weight="500">All three</text>
+  <text x="340" y="342" text-anchor="middle" fill="#3C3489" font-size="12px">Website · Office · SP</text>
+
+  <line x1="40" y1="700" x2="640" y2="700" stroke="#CCCCCC" stroke-width="0.5"/>
+  <text x="340" y="720" text-anchor="middle" fill="#999999" font-size="12px">★  Key opportunity for improvement     ▲  Synced data pipeline</text>
+</svg>
